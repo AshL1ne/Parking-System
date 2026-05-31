@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AdminWindow</class>
+ <widget class="QDialog" name="AdminWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>管理员界面</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTableWidget" name="tableCars">
+     <property name="rowCount">
+      <number>0</number>
+     </property>
+     <property name="columnCount">
+      <number>6</number>
+     </property>
+     <column>
+      <property name="text">
+       <string>车牌号</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>颜色</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>车辆类型</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>入库时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>停车时长</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>停车费用</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+   <item>
+    <layout class="QGridLayout" name="buttonGrid">
+     <item row="0" column="0">
+      <widget class="QPushButton" name="btnAdd">
+       <property name="text">
+        <string>添加车辆</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="btnDelete">
+       <property name="text">
+        <string>删除车辆</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QPushButton" name="btnModify">
+       <property name="text">
+        <string>修改车辆</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QPushButton" name="btnQuery">
+       <property name="text">
+        <string>查询车辆</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QPushButton" name="btnShowAll">
+       <property name="text">
+        <string>显示所有车辆</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QPushButton" name="btnStats">
+       <property name="text">
+        <string>统计停车时长</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="2">
+      <widget class="QPushButton" name="btnExit">
+       <property name="text">
+        <string>退出登录</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
